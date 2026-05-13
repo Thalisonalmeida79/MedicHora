@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>MedicHora|Calculadora de dosagem </title>
+</head>
+<body>
+    <style>
+     header{
+        background-color: rgb(115, 222, 228);
+        text-align: center;
+     }
+
+   
+    
+    
+    </style>
+
+   <header> 
+    <div class="header">
+     <div class="img">
+       <img src="src/pílula.png" style="float: left;" />
+     </div>   
+  
+     <div class="title">
+    
+     <h1 style="color: rgb(17, 58, 63); font-family: Verdana, Geneva, Tahoma, sans-serif;"> Calculadora de Dosagem diária</h1>   
+     <p style="color: rgb(17, 58, 63); font-family: Verdana, Geneva, Tahoma, sans-serif;">Preencha as informações embaixo para calcular sua dosagem.</p>
+     </div>
+     </div>
+     </header>
+
+     <main>
+    <section id="dados-pessoais">
+    <form action="" id="dados-pessoais">
+    <div class="dados-pessoais">
+    <div class="col-1">
+    <label for="nome">Nome: </label>
+    <input id="nome" type="text" placeholder="Nome completo" name="nome">
+    </div>
+
+    <div class="col-2">
+    <label for="email">E-mail: </label>
+    <input id="email" type="text" placeholder="exemplo@email.com" name="email">
+    </div>
+
+    <div class="col-3">
+    <label for="data">Data: </label>
+    <input id="data" type="datetime-local"  name="data">
+    </div>
+    </div>
+  </section>
+
+  <section id="medicamento">
+   <div class="dados-medicamento">
+    <div class="col-1">
+     <label for="medicamento">Nome do medicamento: </label>
+    <input id="medicamento" type="text" placeholder="Nome do medicamento" name="medicamento"
+     />
+    </div>
+     <div class="col-2">
+      <input id="default" type="checkbox" name=/>
+     </div>
+   </div>
+  </section>
+    <section id="dados-dosagem">
+      <div class="dados-dosagem">
+      <div class="col-1">
+      <p>Selecione a dosagem (mg): </p>
+       <label for="dosagem-250mg">250mg</label>
+       <input id="dosagem-250mg" type="radio" name="dosagem"/>
+      <label for="dosagem-500mg">500mg</label>
+       <input id="dosagem-500mg" type="radio" name="dosagem"/>
+       <label for="dosagem-750mg">750mg</label>
+       <input id="dosagem-750mg" type="radio" name="dosagem"/>
+      </div>
+      </div>
+     </section>
+     <section id="calculo"></section>
+
+    </div>
+    
+    </form>
+    </section>
+     </main>
